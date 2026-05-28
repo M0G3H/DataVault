@@ -42,14 +42,14 @@ This Tool is ready for:
 
 ### Core Features
 - ✅ **Multi-format Compression** - Supports zstd, gzip, bzip2, xz
-- ✅ **Strong Encryption** - AES256 symmetric encryption
+- ✅ **Strong Encryption** - AES256, AES192, AES (AES128), and TWOFISH symmetric encryption
 - ✅ **Integrity Verification** - SHA256 checksums for all backups
 - ✅ **Retention Policies** - Daily, weekly, monthly rotation
 - ✅ **Incremental Ready** - Architecture supports incremental backups
 - ✅ **Disk Space Checking** - Prevents backup failures due to insufficient space
 
 ### Security Features
-- 🔐 **Password-based Encryption** - Secure AES256 encryption
+- 🔐 **Password-based Encryption** - Secure symmetric encryption
 - 🔑 **Separate Key/Password Files** - Supports both key and passphrase
 - ✅ **Checksum Validation** - Detect corruption or tampering
 - 🔒 **Root Privilege Handling** - Proper permission management

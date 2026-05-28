@@ -134,7 +134,7 @@ Edit the script directly or use a custom config file:
 # Backup Sources - Directories to backup
 BACKUP_SOURCES=(
     "/etc"                          # System configuration
-    "/home/user/nginx"          # User data
+    "/home/user/nginx"              # User data
     "/var/www"                      # Web files
     "/opt/application"              # Application data
 )

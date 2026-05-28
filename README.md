@@ -23,7 +23,7 @@ A comprehensive, enterprise-grade backup script with compression, encryption, lo
 
 The Professional Backup Solution is a robust, feature-rich backup script designed for enterprise environments. It provides encrypted, compressed backups with integrity checking, retention policies, and comprehensive logging.
   
-**License:** GNU GENERAL PUBLIC LICENSE 
+**License:** GNU GENERAL PUBLIC LICENSE  
 **Author:** M0G3H
 
 This Tool is ready for:

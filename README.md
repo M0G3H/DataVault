@@ -1,5 +1,4 @@
 
-```markdown
 # DataVault : Professional Backup Solution 
 
 A comprehensive, enterprise-grade backup script with compression, encryption, logging, incremental backup capabilities, and multi-channel notifications.
